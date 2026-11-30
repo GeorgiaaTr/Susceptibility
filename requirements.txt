@@ -1,0 +1,15 @@
+geopandas
+joblib
+mapclassify
+matplotlib
+notebook
+numpy
+optuna
+optuna-integration[sklearn]
+pandas
+rasterio
+rioxarray
+scikit-learn
+scipy
+shap
+xarray
