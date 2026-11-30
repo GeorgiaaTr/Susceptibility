@@ -10,7 +10,7 @@ def resolution(input_tif_ref, input_path, method, output_tif_path):
             rm = Resampling.bilinear
          elif method == "mode":
             rm = Resampling.mode
-         output = input_nc.rio.reproject_match(tif_ref, resamling=rm)
+         output = input_nc.rio.reproject_match(tif_ref, resampling=rm)
          output.rio.to_raster(output_tif_path)
      elif str(input_path).endswith(".tif"):
         input_tif = rxr.open_rasterio(input_path)
@@ -18,6 +18,6 @@ def resolution(input_tif_ref, input_path, method, output_tif_path):
             rm = Resampling.bilinear
         elif method == "mode":
             rm = Resampling.mode
-        output = input_tif.rio.reproject_match(tif_ref, resamling=rm)
+        output = input_tif.rio.reproject_match(tif_ref, resampling=rm)
         output.rio.to_raster(output_tif_path)
      return output
